@@ -1,117 +1,79 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Little Evolution – Informativa sulla privacy</title>
-  <style>
-    body {
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
-      color: #24352d;
-      background: #fafcf9;
-    }
-    h1, h2 { color: #225b40; }
-    a { color: #176847; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Little Evolution — Privacy</title>
+<meta name="description" content="Informativa privacy / Privacy policy — Little Evolution e Little Evolution Free, Zamax Production.">
+<script>
+(function () {
+  var requested = new URLSearchParams(window.location.search).get('lang');
+  var preferred = (navigator.languages && navigator.languages.length ? navigator.languages[0] : navigator.language) || 'en';
+  var language = requested === 'it' || requested === 'en' ? requested : (/^it(?:[-_]|$)/i.test(preferred) ? 'it' : 'en');
+  document.documentElement.dataset.language = language;
+  document.documentElement.lang = language;
+})();
+</script>
+<style>
+:root{color-scheme:light;--ink:#24352d;--green:#225b40;--paper:#fafcf9}
+*{box-sizing:border-box}body{max-width:850px;margin:32px auto;padding:0 22px 40px;font:17px/1.7 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+header{padding-bottom:18px;border-bottom:1px solid #cdded2}header p{margin:0;color:#486754;font-size:.94rem}
+nav{display:flex;gap:12px;margin:22px 0;flex-wrap:wrap}nav a{padding:8px 18px;border:1px solid #225b40;border-radius:8px;text-decoration:none;min-height:44px}nav a[aria-current="true"]{background:var(--green);color:white}
+h1{font-size:clamp(1.55rem,5vw,2.05rem);line-height:1.25}h1,h2{color:var(--green)}h2{font-size:1.2rem;margin-top:30px}a{color:#176847;text-underline-offset:3px}a:focus-visible{outline:3px solid #cf8b18;outline-offset:4px}code{overflow-wrap:anywhere;font-size:.86em}p{overflow-wrap:anywhere}.updated{color:#486754;font-size:.95rem}
+html[data-language="it"] section[data-language="en"],html[data-language="en"] section[data-language="it"]{display:none}
+section{scroll-margin-top:18px}
+</style>
 </head>
 <body>
-  <h1>Little Evolution – Informativa sulla privacy</h1>
-  <p>Ultimo aggiornamento: 7 novembre 2026</p>
+<header><strong>Little Evolution · Little Evolution Free</strong><p>Zamax Production</p></header>
+<nav aria-label="Lingua / Language"><a href="#privacy-it" data-choice="it" lang="it">Italiano</a><a href="#privacy-en" data-choice="en" lang="en">English</a></nav>
+<main>
 
-  <p>
-    Questa informativa riguarda Little Evolution
-    (pacchetto Android: com.grovox.littleevolution),
-    sviluppata da Grovox.
-    Per domande sulla privacy:
-    <a href="mailto:grovox@gmail.com">grovox@gmail.com</a>.
-  </p>
-
-  <h2>Dati trattati dal gioco</h2>
-  <p>
-    Little Evolution funziona offline e non richiede un account.
-    Il gioco non raccoglie né trasmette allo sviluppatore o a
-    terze parti dati personali, posizione, contatti o
-    identificativi pubblicitari.
-    Non include pubblicità, servizi di analisi dell'utilizzo
-    o servizi di invio automatico degli errori.
-  </p>
-
-  <h2>Salvataggi sul dispositivo</h2>
-  <p>
-    Il gioco conserva sul dispositivo i progressi della partita,
-    le impostazioni, le classifiche locali e le informazioni
-    sulle creature simulate, comprese le genealogie.
-    Questi dati servono al funzionamento del gioco e non
-    vengono inviati a Grovox.
-  </p>
-
-  <h2>Conservazione, sicurezza ed eliminazione</h2>
-  <p>
-    I salvataggi restano nella memoria dell'app sul dispositivo
-    fino alla loro eliminazione. La protezione dell'accesso
-    a tale memoria è affidata ai meccanismi del sistema operativo.
-    Puoi eliminare i dati locali dalle impostazioni Android,
-    aprendo App, Little Evolution, Memoria e quindi
-    Cancella dati. I nomi delle voci possono variare.
-    Questa operazione elimina anche i progressi salvati.
-  </p>
-  <p>
-    Eventuali backup o ripristini gestiti dal sistema operativo
-    o dai servizi del dispositivo dipendono dalle relative
-    impostazioni e informative e non sono accessibili a Grovox.
-  </p>
-
-  <h2>Google Play</h2>
-  <p>
-    Il download e l'eventuale acquisto dell'app sono gestiti
-    da Google Play secondo le proprie condizioni e informative.
-    Il gioco non riceve i dati delle carte di pagamento.
-    Per maggiori informazioni consulta
-    <a href="https://policies.google.com/privacy">
-      l'informativa sulla privacy di Google
-    </a>.
-  </p>
-
-  <h2>Contatti per assistenza</h2>
-  <p>
-    Se scrivi volontariamente a grovox@gmail.com, il tuo indirizzo
-    email e le informazioni incluse nel messaggio saranno
-    utilizzati per rispondere alla richiesta.
-    Le comunicazioni saranno conservate per il tempo necessario
-    a gestire l'assistenza ed eventuali obblighi applicabili.
-    Puoi scrivere allo stesso indirizzo per richiederne
-    l'eliminazione, fatti salvi tali obblighi.
-    La posta è gestita tramite Gmail.
-  </p>
-
-  <h2>Pubblico di destinazione</h2>
-  <p>
-    Il gioco è destinato a utenti di almeno 13 anni
-    e non è progettato specificamente per bambini sotto i 13 anni.
-  </p>
-
-  <h2>Questa pagina web</h2>
-  <p>
-    L'informativa è ospitata su GitHub Pages.
-    GitHub può registrare dati tecnici della visita,
-    incluso l'indirizzo IP, per motivi di sicurezza,
-    come descritto nella propria
-    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
-      informativa sulla privacy
-    </a>.
-    Questa pagina non aggiunge strumenti di analisi
-    o pubblicità.
-  </p>
-
-  <h2>Aggiornamenti</h2>
-  <p>
-    Questa informativa sarà aggiornata in caso di modifiche
-    alle funzionalità o al trattamento dei dati.
-    La data dell'ultima modifica è indicata all'inizio.
-  </p>
+<section id="privacy-it" lang="it" data-language="it"><h1>Informativa sulla privacy</h1><p class="updated">Ultimo aggiornamento: 28 novembre 2026</p><p>Questa informativa riguarda <strong>Little Evolution</strong> (pacchetto Android: <code>com.grovox.littleevolution</code>) e <strong>Little Evolution Free</strong> (pacchetto Android: <code>com.grovox.littleevolution.free</code>), sviluppate da Grovox (Zamax Production). Per domande sulla privacy: <a href="mailto:grovox@gmail.com">grovox@gmail.com</a>.</p>
+<h2>Dati trattati dal gioco</h2><p>Little Evolution funziona offline e non richiede un account. Il gioco non raccoglie né trasmette allo sviluppatore o a terze parti dati personali, posizione, contatti o identificativi pubblicitari. Non include pubblicità, servizi di analisi dell'utilizzo o servizi di invio automatico degli errori.</p>
+<h2>Salvataggi sul dispositivo</h2><p>Il gioco conserva sul dispositivo i progressi della partita, le impostazioni, le classifiche locali e le informazioni sulle creature simulate, comprese le genealogie. Questi dati servono al funzionamento del gioco e non vengono inviati a Grovox.</p>
+<h2>Conservazione, sicurezza ed eliminazione</h2><p>I salvataggi restano nella memoria dell'app sul dispositivo fino alla loro eliminazione. La protezione dell'accesso a tale memoria è affidata ai meccanismi del sistema operativo. Puoi eliminare i dati locali dalle impostazioni Android, aprendo App, Little Evolution o Little Evolution Free, Memoria e quindi Cancella dati. I nomi delle voci possono variare. Questa operazione elimina anche i progressi salvati.</p><p>Eventuali backup o ripristini gestiti dal sistema operativo o dai servizi del dispositivo dipendono dalle relative impostazioni e informative e non sono accessibili a Grovox.</p>
+<h2>Google Play</h2><p>Il download e l'eventuale acquisto dell'app sono gestiti da Google Play secondo le proprie condizioni e informative. Il gioco non riceve i dati delle carte di pagamento. Per maggiori informazioni consulta <a href="https://policies.google.com/privacy?hl=it">l'informativa sulla privacy di Google</a>.</p>
+<h2>Contatti per assistenza</h2><p>Se scrivi volontariamente a <a href="mailto:grovox@gmail.com">grovox@gmail.com</a>, il tuo indirizzo email e le informazioni incluse nel messaggio saranno utilizzati per rispondere alla richiesta. Le comunicazioni saranno conservate per il tempo necessario a gestire l'assistenza ed eventuali obblighi applicabili. Puoi scrivere allo stesso indirizzo per richiederne l'eliminazione, fatti salvi tali obblighi. La posta è gestita tramite Gmail.</p>
+<h2>Pubblico di destinazione</h2><p>Il gioco è destinato a utenti di almeno 13 anni e non è progettato specificamente per bambini sotto i 13 anni.</p>
+<h2>Questa pagina web</h2><p>L'informativa è ospitata su GitHub Pages. GitHub può registrare dati tecnici della visita, incluso l'indirizzo IP, per motivi di sicurezza, come descritto nella propria <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">informativa sulla privacy</a>. Questa pagina non aggiunge strumenti di analisi o pubblicità.</p>
+<h2>Aggiornamenti</h2><p>Questa informativa sarà aggiornata in caso di modifiche alle funzionalità o al trattamento dei dati. La data dell'ultima modifica è indicata all'inizio.</p>
+</section>
+<section id="privacy-en" lang="en" data-language="en"><h1>Privacy policy</h1><p class="updated">Last updated: 28 November 2026</p><p>This policy applies to <strong>Little Evolution</strong> (Android package: <code>com.grovox.littleevolution</code>) and <strong>Little Evolution Free</strong> (Android package: <code>com.grovox.littleevolution.free</code>), developed by Grovox (Zamax Production). For privacy questions, contact <a href="mailto:grovox@gmail.com">grovox@gmail.com</a>.</p>
+<h2>Data processed by the game</h2><p>Little Evolution works offline and does not require an account. The game does not collect or transmit personal data, location, contacts or advertising identifiers to the developer or third parties. It does not include advertising, usage analytics or automatic crash reporting services.</p>
+<h2>On-device saves</h2><p>The game stores game progress, settings, local rankings and information about simulated creatures, including their family trees, on your device. This data is used to operate the game and is not sent to Grovox.</p>
+<h2>Retention, security and deletion</h2><p>Saved data remains in the app's storage on your device until it is deleted. Access to that storage is protected by the operating system's security mechanisms. You can delete local data in Android settings by opening Apps, Little Evolution or Little Evolution Free, Storage, then Clear data. Menu names may vary. This also deletes your saved progress.</p><p>Any backups or restores managed by the operating system or device services depend on their respective settings and privacy policies and are not accessible to Grovox.</p>
+<h2>Google Play</h2><p>App downloads and any app purchases are handled by Google Play under its own terms and privacy policies. The game does not receive payment card details. For more information, see <a href="https://policies.google.com/privacy?hl=en">Google's privacy policy</a>.</p>
+<h2>Support contacts</h2><p>If you voluntarily email <a href="mailto:grovox@gmail.com">grovox@gmail.com</a>, your email address and the information in your message will be used to respond to your request. Communications will be retained for as long as necessary to provide support and meet any applicable obligations. You may email the same address to request deletion, subject to those obligations. Email is managed through Gmail.</p>
+<h2>Intended audience</h2><p>The game is intended for users aged 13 and over and is not specifically designed for children under 13.</p>
+<h2>This web page</h2><p>This policy is hosted on GitHub Pages. GitHub may log technical visit data, including your IP address, for security purposes, as described in its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. This page adds no analytics or advertising tools.</p>
+<h2>Updates</h2><p>This policy will be updated if features or data processing change. The date of the latest revision is shown at the top.</p>
+</section>
+</main>
+<script>
+(function () {
+  function setLanguage(language, updateUrl) {
+    document.documentElement.lang = language;
+    document.documentElement.dataset.language = language;
+    document.title = 'Little Evolution — ' + (language === 'it' ? 'Informativa sulla privacy' : 'Privacy policy');
+    document.querySelectorAll('[data-choice]').forEach(function (link) {
+      link.setAttribute('aria-current', String(link.dataset.choice === language));
+    });
+    if (updateUrl) {
+      var url = new URL(window.location.href);
+      url.searchParams.set('lang', language);
+      url.hash = '';
+      history.replaceState(null, '', url);
+    }
+  }
+  setLanguage(document.documentElement.dataset.language, false);
+  document.querySelectorAll('[data-choice]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      setLanguage(link.dataset.choice, true);
+    });
+  });
+})();
+</script>
 </body>
 </html>
